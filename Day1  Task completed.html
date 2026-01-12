@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internship Day 1 – Dynamic Web Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            background: #ffffff;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        button {
+            background: #4facfe;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #00c6ff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 1px solid #999;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+        }
+
+        .time {
+            font-weight: bold;
+            color: #222;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="greeting">Welcome!</h1>
+
+    <p>
+        My name is <b>Arshad Kholiya </b>. I am currently doing my internship and learning
+        web development. This page is created as part of my Day-1 task.
+    </p>
+
+    <h2>About Me</h2>
+    <p>
+        I am passionate about technology and enjoy learning new things.
+        Web development helps me create interactive and useful websites.
+    </p>
+
+    <h3>My Skills</h3>
+    <ul>
+        <li>Basic Computer Knowledge</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript Basics</li>
+    </ul>
+
+    <h3>My Learning Goals</h3>
+    <ol>
+        <li>Become a Frontend Developer</li>
+        <li>Learn JavaScript Deeply</li>
+        <li>Create Dynamic Websites</li>
+    </ol>
+<img src=c:\Users\arsha\OneDrive\Desktop\1721174916441.jpg width="500" alt="My Image">
+    <h3>Student Details</h3>
+    <table>
+        <tr>
+            <th>Your Name</th>
+            <th>Your College Name</th>
+            <th>Your Department</th>
+        </tr>
+        <tr>
+            <td>Kholiya Arshad</td>
+            <td>Gyanmanjari Innovative University</td>
+            <td>IT</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="message"></p>
+
+    <p class="time">
+        Current Date & Time: <span id="dateTime"></span>
+    </p>
+
+    <br>
+
+    <a href="https://www.google.com" target="_blank">
+        <button>Visit Google</button>
+    </a>
+
+    <footer>
+        <p>Internship Project – Day 1</p>
+    </footer>
+
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "Thank you for clicking! JavaScript is working perfectly ✅";
+    }
+
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("dateTime").innerHTML = now.toLocaleString();
+    }
+
+    function greetingMessage() {
+        const hour = new Date().getHours();
+        let greeting = "Welcome!";
+
+        if (hour < 12) {
+            greeting = "Good Morning ☀️";
+        } else if (hour < 18) {
+            greeting = "Good Afternoon 🌤️";
+        } else {
+            greeting = "Good Evening 🌙";
+        }
+
+        document.getElementById("greeting").innerHTML = greeting;
+    }
+
+    greetingMessage();
+    updateTime();
+    setInterval(updateTime, 1000);
+</script>
+
+</body>
+</html>
